@@ -119,6 +119,7 @@
 </head>
 <body>
 <script src="js/fi-shell.js"></script>
+<script src="js/depth-chart.js"></script>
 <script>
 const main = fiShell({ page:'teams', pageLabel:'Teams', status:'loading' });
 
@@ -159,7 +160,7 @@ main.innerHTML = `
 
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
-let RECORDS = null, RECORDS_2025 = null, TEAMSTATS = null, TEAMSTATS_2025 = null, statsYear = 2026, COVERAGE = null, CBDB = null, ROSTERS = null, activeTeam = null, activeSec = 'offense', lastFocus = null;
+let RECORDS = null, RECORDS_2025 = null, TEAMSTATS = null, TEAMSTATS_2025 = null, statsYear = 2026, COVERAGE = null, CBDB = null, ROSTERS = null, activeTeam = null, activeSec = 'offense', lastFocus = null, rosterView = 'depth';
 
 async function load(){
   fiStatus("Loading","loading");
@@ -272,6 +273,8 @@ async function load(){
     const resR = await fetch(`rosters/latest.json`, { cache: 'no-store' });
     if(resR.ok) ROSTERS = await resR.json();
   }catch(e){ console.error('rosters/latest.json failed to load or parse:', e); }
+
+  try{ await dcLoad(latestWeek ? latestWeek + 1 : 18); }catch(e){ console.error('depth chart failed to load:', e); }
 
   fiStatus("Ready");
   fiUpdated(`through week ${latestWeek}`);
@@ -975,7 +978,13 @@ function renderStats(){
   const box = $("statBody");
 
   if(activeSec === 'roster'){
-    box.innerHTML = rosterHTML(activeTeam);
+    box.innerHTML = `<div class="dc-sub">
+        <button type="button" data-rv="depth" aria-pressed="${rosterView==='depth'}">Depth Chart</button>
+        <button type="button" data-rv="roster" aria-pressed="${rosterView==='roster'}">Full Roster</button>
+      </div>` + (rosterView === 'depth' ? dcAsOf() + dcTeamHTML(activeTeam) : rosterHTML(activeTeam));
+    box.querySelectorAll('.dc-sub button').forEach(b => b.addEventListener('click', () => {
+      rosterView = b.dataset.rv; renderStats();
+    }));
     return;
   }
 
