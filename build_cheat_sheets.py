@@ -90,6 +90,17 @@ def starter(starters, pos, idx=0):
     return rows[idx] if len(rows) > idx else None
 
 
+def depth_players(players, pos, n):
+    """Top n players at a position by depth-chart rank (rank 1 first), who have played this season."""
+    rows = []
+    for p in players:
+        dc = p.get("depth_chart") or {}
+        if dc.get("pos_abb") == pos and ((p.get("season") or {}).get("games") or 0) >= 1:
+            rows.append((dc.get("pos_rank") or 99, p))
+    rows.sort(key=lambda x: x[0])
+    return [p for _, p in rows[:n]]
+
+
 def pm(player, key):
     return ((player or {}).get("season") or {}).get("m", {}).get(key)
 
@@ -181,21 +192,31 @@ def cheat_sheet(ev, week, season, no_pff=False):
             vs = with_rank(od["team_def"], "pass_ypg", "pass yds/gm allowed", 1)
             qb_lines.append(f"- {qb['name']} ({t}): {', '.join(b for b in bits if b)}" + (f" — vs. {o} pass D: {vs}" if vs else ""))
 
-        rb = starter(sts, "RB")
-        if rb:
-            p = find_player(pls, rb["name"])
+        # Backfields are committees and the snap-share starter list can miss a team's RB or pick a
+        # backup, so lead with the depth chart: top two backs per team.
+        backs = depth_players(pls, "RB", 2)
+        if not backs:
+            r0 = starter(sts, "RB")
+            p0 = find_player(pls, r0["name"]) if r0 else None
+            backs = [p0] if p0 else []
+        for p in backs:
             gms = ((p or {}).get("season") or {}).get("games")
             bits = []
             if pm(p, "rush_ypg") is not None:
                 bits.append(f"{fmt(pm(p, 'rush_ypg'))} rush yds/gm")
-            if gms is not None and gms < 3:
+            if pm(p, "car_pg") is not None:
+                bits.append(f"{fmt(pm(p, 'car_pg'))} carries/gm")
+            if pm(p, "rec_ypg") is not None:
+                bits.append(f"{fmt(pm(p, 'rec_ypg'))} rec yds/gm")
+            if gms is not None and gms < 4:
                 p25 = ((p or {}).get("season_2025") or {}).get("m", {}).get("rush_ypg")
-                if p25 is not None:
-                    bits.append(f"*(only {gms} game{'s' if gms != 1 else ''} in 2026; 2025: {fmt(p25)} rush yds/gm)*")
+                bits.append(f"*(only {gms} game{'s' if gms != 1 else ''} in 2026" + (f"; 2025: {fmt(p25)} rush yds/gm" if p25 is not None else "") + ")*")
+            rank = ((p.get("depth_chart") or {}).get("pos_rank"))
+            tag = f"RB{rank}" if rank else "RB"
             run_d = with_rank(od["team_def"], "rush_ypg", "rush yds/gm allowed", 1)
             to_rb = with_rank(od["def"]["RB"], "rush_ypg", "to RBs specifically", 1)
             vs = ", ".join(x for x in (run_d, to_rb) if x)
-            rb_lines.append(f"- {rb['name']} ({t}): {', '.join(bits)}" + (f" — vs. {o} run D: {vs}" if vs else ""))
+            rb_lines.append(f"- {p['name']} ({t}, {tag}): {', '.join(bits)}" + (f" — vs. {o} run D: {vs}" if vs else ""))
 
         for pos, idx in (("WR", 0), ("WR", 1), ("TE", 0)):
             r = starter(sts, pos, idx)
