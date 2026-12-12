@@ -253,15 +253,6 @@
    "week": 8
   },
   {
-   "player": "Jayden Daniels",
-   "market": "pass_rush",
-   "line": 240.5,
-   "over_price": null,
-   "under_price": null,
-   "source": "manual (typed from FanDuel)",
-   "week": 8
-  },
-  {
    "player": "Tanner McKee",
    "market": "pass_rush",
    "line": 202.5,
@@ -287,6 +278,15 @@
    "under_price": null,
    "source": "manual (typed from FanDuel)",
    "week": 8
+  },
+  {
+   "player": "Jayden Daniels",
+   "market": "pass_rush",
+   "line": 254.5,
+   "over_price": -113.0,
+   "under_price": -113.0,
+   "source": "manual (typed from FanDuel)",
+   "week": 13
   }
  ]
 }

@@ -1,0 +1,124 @@
+{
+  "games": {
+    "MIN_NE": {
+      "away": "MIN",
+      "home": "NE",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:24.700551+00:00",
+      "cheat_sheet_only": true
+    },
+    "TB_BAL": {
+      "away": "TB",
+      "home": "BAL",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:24.742335+00:00",
+      "cheat_sheet_only": true
+    },
+    "NO_CAR": {
+      "away": "NO",
+      "home": "CAR",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:24.780762+00:00",
+      "cheat_sheet_only": true
+    },
+    "KC_CIN": {
+      "away": "KC",
+      "home": "CIN",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:24.825598+00:00",
+      "cheat_sheet_only": true
+    },
+    "ATL_CLE": {
+      "away": "ATL",
+      "home": "CLE",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:24.870888+00:00",
+      "cheat_sheet_only": true
+    },
+    "TEN_DET": {
+      "away": "TEN",
+      "home": "DET",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:24.920447+00:00",
+      "cheat_sheet_only": true
+    },
+    "CHI_MIA": {
+      "away": "CHI",
+      "home": "MIA",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:24.967243+00:00",
+      "cheat_sheet_only": true
+    },
+    "DEN_NYJ": {
+      "away": "DEN",
+      "home": "NYJ",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.007496+00:00",
+      "cheat_sheet_only": true
+    },
+    "IND_PHI": {
+      "away": "IND",
+      "home": "PHI",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.047180+00:00",
+      "cheat_sheet_only": true
+    },
+    "HOU_WAS": {
+      "away": "HOU",
+      "home": "WAS",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.087795+00:00",
+      "cheat_sheet_only": true
+    },
+    "LAC_LV": {
+      "away": "LAC",
+      "home": "LV",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.129015+00:00",
+      "cheat_sheet_only": true
+    },
+    "NYG_SEA": {
+      "away": "NYG",
+      "home": "SEA",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.171126+00:00",
+      "cheat_sheet_only": true
+    },
+    "LAR_SF": {
+      "away": "LAR",
+      "home": "SF",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.209169+00:00",
+      "cheat_sheet_only": true
+    },
+    "BUF_GB": {
+      "away": "BUF",
+      "home": "GB",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.245732+00:00",
+      "cheat_sheet_only": true
+    },
+    "PIT_JAX": {
+      "away": "PIT",
+      "home": "JAX",
+      "season": 2026,
+      "week": 14,
+      "generated_at": "2026-12-12T14:03:25.287308+00:00",
+      "cheat_sheet_only": true
+    }
+  }
+}
