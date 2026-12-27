@@ -429,54 +429,154 @@
         "ungraded": 0,
         "units": 0.0
       }
+    },
+    "wk15": {
+      "overall": {
+        "w": 28,
+        "l": 20,
+        "p": 0,
+        "ungraded": 0,
+        "units": 4.14
+      },
+      "favorite_ou": {
+        "w": 17,
+        "l": 15,
+        "p": 0,
+        "ungraded": 0,
+        "units": 0.12
+      },
+      "parlays": {
+        "w": 0,
+        "l": 3,
+        "p": 0,
+        "ungraded": 0,
+        "units": -3.0
+      },
+      "best_10": {
+        "w": 5,
+        "l": 5,
+        "p": 0,
+        "ungraded": 0,
+        "units": -1.1
+      },
+      "spread_parlays": {
+        "w": 0,
+        "l": 0,
+        "p": 0,
+        "ungraded": 0,
+        "units": 0.0
+      },
+      "td_parlays": {
+        "w": 0,
+        "l": 0,
+        "p": 0,
+        "ungraded": 0,
+        "units": 0.0
+      },
+      "prop_breakdown": {
+        "w": 32,
+        "l": 22,
+        "p": 0,
+        "ungraded": 0,
+        "units": 6.21
+      },
+      "unique": {
+        "w": 28,
+        "l": 20,
+        "p": 0,
+        "ungraded": 0,
+        "units": 4.14
+      },
+      "entries": {
+        "w": 59,
+        "l": 46,
+        "p": 0,
+        "ungraded": 0,
+        "units": 0.0
+      },
+      "parlays_legs": {
+        "w": 2,
+        "l": 2,
+        "p": 0,
+        "ungraded": 0,
+        "units": -0.23
+      },
+      "td_parlays_legs": {
+        "w": 0,
+        "l": 0,
+        "p": 0,
+        "ungraded": 0,
+        "units": 0.0
+      },
+      "spread_parlays_legs": {
+        "w": 0,
+        "l": 0,
+        "p": 0,
+        "ungraded": 0,
+        "units": 0.0
+      }
     }
   },
   "season_totals": {
-    "parlays": {
-      "w": 7,
-      "l": 30,
-      "p": 0,
-      "ungraded": 0,
-      "units": 5.23
-    },
-    "unique": {
-      "w": 116,
-      "l": 135,
-      "p": 3,
-      "ungraded": 0,
-      "units": -34.0
-    },
-    "best_10": {
-      "w": 14,
-      "l": 25,
+    "spread_parlays_legs": {
+      "w": 10,
+      "l": 9,
       "p": 1,
       "ungraded": 0,
-      "units": -12.86
-    },
-    "favorite_ou": {
-      "w": 82,
-      "l": 92,
-      "p": 2,
-      "ungraded": 0,
-      "units": -19.89
+      "units": 0.2
     },
     "overall": {
-      "w": 116,
-      "l": 135,
+      "w": 144,
+      "l": 155,
       "p": 3,
       "ungraded": 0,
-      "units": -34.0
+      "units": -29.86
     },
-    "prop_breakdown": {
-      "w": 128,
-      "l": 151,
+    "unique": {
+      "w": 144,
+      "l": 155,
       "p": 3,
       "ungraded": 0,
-      "units": -39.1
+      "units": -29.86
+    },
+    "best_10": {
+      "w": 19,
+      "l": 30,
+      "p": 1,
+      "ungraded": 0,
+      "units": -13.96
+    },
+    "td_parlays": {
+      "w": 3,
+      "l": 17,
+      "p": 0,
+      "ungraded": 0,
+      "units": -9.2
+    },
+    "td_parlays_legs": {
+      "w": 12,
+      "l": 14,
+      "p": 0,
+      "ungraded": 0,
+      "units": -2.57
+    },
+    "favorite_ou": {
+      "w": 99,
+      "l": 107,
+      "p": 2,
+      "ungraded": 0,
+      "units": -19.77
+    },
+    "parlays": {
+      "w": 7,
+      "l": 33,
+      "p": 0,
+      "ungraded": 0,
+      "units": 2.23
     },
     "entries": {
-      "w": 386,
-      "l": 424,
+      "w": 445,
+      "l": 470,
       "p": 7,
       "ungraded": 0,
       "units": 0.0
@@ -488,34 +588,20 @@
       "ungraded": 0,
       "units": -14.0
     },
-    "td_parlays_legs": {
-      "w": 12,
-      "l": 14,
-      "p": 0,
-      "ungraded": 0,
-      "units": -2.57
-    },
-    "spread_parlays_legs": {
-      "w": 10,
-      "l": 9,
-      "p": 1,
-      "ungraded": 0,
-      "units": 0.2
-    },
-    "td_parlays": {
-      "w": 3,
-      "l": 17,
-      "p": 0,
-      "ungraded": 0,
-      "units": -9.2
-    },
     "parlays_legs": {
-      "w": 23,
-      "l": 32,
+      "w": 25,
+      "l": 34,
       "p": 0,
       "ungraded": 0,
-      "units": -11.86
+      "units": -12.09
+    },
+    "prop_breakdown": {
+      "w": 160,
+      "l": 173,
+      "p": 3,
+      "ungraded": 0,
+      "units": -32.89
     }
   },
-  "generated_at": "2026-11-03T22:37:57.981101+00:00"
+  "generated_at": "2026-12-27T11:25:44.877169+00:00"
 }
