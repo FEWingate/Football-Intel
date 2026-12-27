@@ -1,0 +1,40 @@
+{
+  "batches": {
+    "props_parlay_report_batch5_TB.json": {
+      "games": [
+        "TB_ATL",
+        "CLE_BAL",
+        "LAC_MIA",
+        "ARI_NO",
+        "NE_NYJ"
+      ],
+      "generated_at": "2026-12-27T10:48:56.373793+00:00"
+    },
+    "props_parlay_report_batch5_CAR.json": {
+      "games": [
+        "CAR_PIT",
+        "TEN_LV",
+        "SF_KC",
+        "JAX_DAL",
+        "NYG_DET"
+      ],
+      "generated_at": "2026-12-27T11:04:49.166405+00:00"
+    },
+    "props_parlay_report_WHOLEWEEK.json": {
+      "games": [
+        "TB_ATL",
+        "CLE_BAL",
+        "LAC_MIA",
+        "ARI_NO",
+        "NE_NYJ",
+        "CAR_PIT",
+        "TEN_LV",
+        "SF_KC",
+        "JAX_DAL",
+        "NYG_DET"
+      ],
+      "generated_at": "2026-12-27T11:12:14.160861+00:00",
+      "whole_week_parlays_only": true
+    }
+  }
+}
